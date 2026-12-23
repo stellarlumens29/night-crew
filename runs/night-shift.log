@@ -1,0 +1,300 @@
+2026-12-23T10:20:33.414Z [crew] START night shift startedAt=2026-12-23T10:20:33.413Z
+2026-12-23T10:20:33.416Z [scout] cycle 1 scanning repo for docs drift
+2026-12-23T10:20:33.512Z [scout] cycle 1 scanned 27 files, 2 issue(s): crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:20:42.216Z [omega] cycle 1 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 1: 2 docs drift issues
+2026-12-23T10:20:42.228Z [reporter] cycle 1 morning report updated, state saved, sleeping 300s
+2026-12-23T10:25:42.235Z [scout] cycle 2 scanning repo for docs drift
+2026-12-23T10:25:42.417Z [scout] cycle 2 scanned 28 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:25:51.119Z [omega] cycle 2 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 2: 3 docs drift issues
+2026-12-23T10:25:51.128Z [reporter] cycle 2 morning report updated, state saved, sleeping 300s
+2026-12-23T10:30:51.166Z [scout] cycle 3 scanning repo for docs drift
+2026-12-23T10:30:51.324Z [scout] cycle 3 scanned 28 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:30:58.232Z [omega] cycle 3 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 3: 3 docs drift issues
+2026-12-23T10:30:58.250Z [reporter] cycle 3 morning report updated, state saved, sleeping 300s
+2026-12-23T10:35:58.268Z [scout] cycle 4 scanning repo for docs drift
+2026-12-23T10:35:58.541Z [scout] cycle 4 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:36:16.818Z [omega] cycle 4 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 4: 3 docs drift issues
+2026-12-23T10:36:16.824Z [reporter] cycle 4 morning report updated, state saved, sleeping 300s
+2026-12-23T10:41:16.831Z [scout] cycle 5 scanning repo for docs drift
+2026-12-23T10:41:16.942Z [scout] cycle 5 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:41:28.545Z [omega] cycle 5 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 5: 3 docs drift issues
+2026-12-23T10:41:28.549Z [reporter] cycle 5 morning report updated, state saved, sleeping 300s
+2026-12-23T10:46:28.612Z [scout] cycle 6 scanning repo for docs drift
+2026-12-23T10:46:28.836Z [scout] cycle 6 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:46:41.446Z [omega] cycle 6 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 6: 3 docs drift issues
+2026-12-23T10:46:41.460Z [reporter] cycle 6 morning report updated, state saved, sleeping 300s
+2026-12-23T10:51:41.517Z [scout] cycle 7 scanning repo for docs drift
+2026-12-23T10:51:41.647Z [scout] cycle 7 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:51:55.555Z [omega] cycle 7 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 7: 3 docs drift issues
+2026-12-23T10:51:55.628Z [reporter] cycle 7 morning report updated, state saved, sleeping 300s
+2026-12-23T10:56:55.638Z [scout] cycle 8 scanning repo for docs drift
+2026-12-23T10:56:56.017Z [scout] cycle 8 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T10:57:07.418Z [omega] cycle 8 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 8: 3 docs drift issues
+2026-12-23T10:57:07.422Z [reporter] cycle 8 morning report updated, state saved, sleeping 300s
+2026-12-23T11:02:07.432Z [scout] cycle 9 scanning repo for docs drift
+2026-12-23T11:02:07.749Z [scout] cycle 9 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:02:18.751Z [omega] cycle 9 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 9: 3 docs drift issues
+2026-12-23T11:02:18.757Z [reporter] cycle 9 morning report updated, state saved, sleeping 300s
+2026-12-23T11:07:18.860Z [scout] cycle 10 scanning repo for docs drift
+2026-12-23T11:07:19.151Z [scout] cycle 10 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:07:29.642Z [omega] cycle 10 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 10: 3 docs drift issues
+2026-12-23T11:07:29.716Z [reporter] cycle 10 morning report updated, state saved, sleeping 300s
+2026-12-23T11:12:29.723Z [scout] cycle 11 scanning repo for docs drift
+2026-12-23T11:12:29.935Z [scout] cycle 11 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:12:41.827Z [omega] cycle 11 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 11: 3 docs drift issues
+2026-12-23T11:12:41.836Z [reporter] cycle 11 morning report updated, state saved, sleeping 300s
+2026-12-23T11:17:41.843Z [scout] cycle 12 scanning repo for docs drift
+2026-12-23T11:17:42.052Z [scout] cycle 12 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:17:52.156Z [omega] cycle 12 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 12: 3 docs drift issues
+2026-12-23T11:17:52.160Z [reporter] cycle 12 morning report updated, state saved, sleeping 300s
+2026-12-23T11:22:52.211Z [scout] cycle 13 scanning repo for docs drift
+2026-12-23T11:22:52.348Z [scout] cycle 13 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:23:05.214Z [omega] cycle 13 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 13: 3 docs drift issues
+2026-12-23T11:23:05.223Z [reporter] cycle 13 morning report updated, state saved, sleeping 300s
+2026-12-23T11:28:05.230Z [scout] cycle 14 scanning repo for docs drift
+2026-12-23T11:28:05.448Z [scout] cycle 14 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:28:19.519Z [omega] cycle 14 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 14: 3 docs drift issues
+2026-12-23T11:28:19.535Z [reporter] cycle 14 morning report updated, state saved, sleeping 300s
+2026-12-23T11:33:19.542Z [scout] cycle 15 scanning repo for docs drift
+2026-12-23T11:33:19.745Z [scout] cycle 15 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:33:33.117Z [omega] cycle 15 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 15: 3 docs drift issues
+2026-12-23T11:33:33.126Z [reporter] cycle 15 morning report updated, state saved, sleeping 300s
+2026-12-23T11:38:33.136Z [scout] cycle 16 scanning repo for docs drift
+2026-12-23T11:38:33.347Z [scout] cycle 16 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:38:42.935Z [omega] cycle 16 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 16: 3 docs drift issues
+2026-12-23T11:38:42.943Z [reporter] cycle 16 morning report updated, state saved, sleeping 300s
+2026-12-23T11:43:42.951Z [scout] cycle 17 scanning repo for docs drift
+2026-12-23T11:43:43.058Z [scout] cycle 17 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:43:50.728Z [omega] cycle 17 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 17: 3 docs drift issues
+2026-12-23T11:43:50.736Z [reporter] cycle 17 morning report updated, state saved, sleeping 300s
+2026-12-23T11:48:50.747Z [scout] cycle 18 scanning repo for docs drift
+2026-12-23T11:48:51.034Z [scout] cycle 18 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:49:01.117Z [omega] cycle 18 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 18: 3 docs drift issues
+2026-12-23T11:49:01.124Z [reporter] cycle 18 morning report updated, state saved, sleeping 300s
+2026-12-23T11:54:01.131Z [scout] cycle 19 scanning repo for docs drift
+2026-12-23T11:54:01.242Z [scout] cycle 19 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:54:09.254Z [omega] cycle 19 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 19: 3 docs drift issues
+2026-12-23T11:54:09.319Z [reporter] cycle 19 morning report updated, state saved, sleeping 300s
+2026-12-23T11:59:09.326Z [scout] cycle 20 scanning repo for docs drift
+2026-12-23T11:59:09.547Z [scout] cycle 20 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T11:59:17.214Z [omega] cycle 20 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 20: 3 docs drift issues
+2026-12-23T11:59:17.219Z [reporter] cycle 20 morning report updated, state saved, sleeping 300s
+2026-12-23T12:04:17.227Z [scout] cycle 21 scanning repo for docs drift
+2026-12-23T12:04:17.421Z [scout] cycle 21 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:04:25.549Z [omega] cycle 21 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 21: 3 docs drift issues
+2026-12-23T12:04:25.557Z [reporter] cycle 21 morning report updated, state saved, sleeping 300s
+2026-12-23T12:09:25.564Z [scout] cycle 22 scanning repo for docs drift
+2026-12-23T12:09:25.841Z [scout] cycle 22 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:09:37.239Z [omega] cycle 22 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 22: 3 docs drift issues
+2026-12-23T12:09:37.249Z [reporter] cycle 22 morning report updated, state saved, sleeping 300s
+2026-12-23T12:10:54.787Z [crew] RESUMED from saved state cycle=22 startedAt=2026-12-23T10:20:33.413Z (pull-the-plug recovery, no repeated finished work)
+2026-12-23T12:10:54.803Z [scout] cycle 23 scanning repo for docs drift
+2026-12-23T12:10:54.837Z [scout] cycle 23 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:10:54.846Z [omega] cycle 23 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 23: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T12:10:54.847Z [reporter] cycle 23 morning report updated, state saved, sleeping 300s
+2026-12-23T12:15:54.854Z [scout] cycle 24 scanning repo for docs drift
+2026-12-23T12:15:54.881Z [scout] cycle 24 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:15:56.842Z [omega] cycle 24 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 24: 3 docs drift issues
+2026-12-23T12:15:56.850Z [reporter] cycle 24 morning report updated, state saved, sleeping 300s
+2026-12-23T12:20:56.851Z [scout] cycle 25 scanning repo for docs drift
+2026-12-23T12:20:56.890Z [scout] cycle 25 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:20:59.175Z [omega] cycle 25 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 25: 3 docs drift issues
+2026-12-23T12:20:59.183Z [reporter] cycle 25 morning report updated, state saved, sleeping 300s
+2026-12-23T12:25:59.185Z [scout] cycle 26 scanning repo for docs drift
+2026-12-23T12:25:59.230Z [scout] cycle 26 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:26:01.153Z [omega] cycle 26 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 26: 3 docs drift issues
+2026-12-23T12:26:01.156Z [reporter] cycle 26 morning report updated, state saved, sleeping 300s
+2026-12-23T12:31:01.167Z [scout] cycle 27 scanning repo for docs drift
+2026-12-23T12:31:01.209Z [scout] cycle 27 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:31:03.224Z [omega] cycle 27 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 27: 3 docs drift issues
+2026-12-23T12:31:03.233Z [reporter] cycle 27 morning report updated, state saved, sleeping 300s
+2026-12-23T12:36:03.257Z [scout] cycle 28 scanning repo for docs drift
+2026-12-23T12:36:03.297Z [scout] cycle 28 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:36:05.334Z [omega] cycle 28 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 28: 3 docs drift issues
+2026-12-23T12:36:05.340Z [reporter] cycle 28 morning report updated, state saved, sleeping 300s
+2026-12-23T12:41:05.341Z [scout] cycle 29 scanning repo for docs drift
+2026-12-23T12:41:05.386Z [scout] cycle 29 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:41:07.262Z [omega] cycle 29 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 29: 3 docs drift issues
+2026-12-23T12:41:07.271Z [reporter] cycle 29 morning report updated, state saved, sleeping 300s
+2026-12-23T12:46:07.281Z [scout] cycle 30 scanning repo for docs drift
+2026-12-23T12:46:07.370Z [scout] cycle 30 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:46:09.640Z [omega] cycle 30 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 30: 3 docs drift issues
+2026-12-23T12:46:09.647Z [reporter] cycle 30 morning report updated, state saved, sleeping 300s
+2026-12-23T12:51:09.669Z [scout] cycle 31 scanning repo for docs drift
+2026-12-23T12:51:09.769Z [scout] cycle 31 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:51:11.662Z [omega] cycle 31 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 31: 3 docs drift issues
+2026-12-23T12:51:11.678Z [reporter] cycle 31 morning report updated, state saved, sleeping 300s
+2026-12-23T12:56:11.684Z [scout] cycle 32 scanning repo for docs drift
+2026-12-23T12:56:11.777Z [scout] cycle 32 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T12:56:13.794Z [omega] cycle 32 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 32: 3 docs drift issues
+2026-12-23T12:56:13.802Z [reporter] cycle 32 morning report updated, state saved, sleeping 300s
+2026-12-23T13:01:13.803Z [scout] cycle 33 scanning repo for docs drift
+2026-12-23T13:01:13.855Z [scout] cycle 33 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:01:15.972Z [omega] cycle 33 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 33: 3 docs drift issues
+2026-12-23T13:01:15.975Z [reporter] cycle 33 morning report updated, state saved, sleeping 300s
+2026-12-23T13:06:15.978Z [scout] cycle 34 scanning repo for docs drift
+2026-12-23T13:06:16.075Z [scout] cycle 34 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:06:17.941Z [omega] cycle 34 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 34: 3 docs drift issues
+2026-12-23T13:06:17.943Z [reporter] cycle 34 morning report updated, state saved, sleeping 300s
+2026-12-23T13:11:18.098Z [scout] cycle 35 scanning repo for docs drift
+2026-12-23T13:11:18.238Z [scout] cycle 35 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:11:26.435Z [omega] cycle 35 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 35: 3 docs drift issues
+2026-12-23T13:11:26.442Z [reporter] cycle 35 morning report updated, state saved, sleeping 300s
+2026-12-23T13:16:26.448Z [scout] cycle 36 scanning repo for docs drift
+2026-12-23T13:16:26.511Z [scout] cycle 36 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:16:28.503Z [omega] cycle 36 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 36: 3 docs drift issues
+2026-12-23T13:16:28.510Z [reporter] cycle 36 morning report updated, state saved, sleeping 300s
+2026-12-23T13:21:28.531Z [scout] cycle 37 scanning repo for docs drift
+2026-12-23T13:21:28.582Z [scout] cycle 37 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:21:30.528Z [omega] cycle 37 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 37: 3 docs drift issues
+2026-12-23T13:21:30.531Z [reporter] cycle 37 morning report updated, state saved, sleeping 300s
+2026-12-23T13:26:30.558Z [scout] cycle 38 scanning repo for docs drift
+2026-12-23T13:26:30.626Z [scout] cycle 38 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:26:32.763Z [omega] cycle 38 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 38: 3 docs drift issues
+2026-12-23T13:26:32.770Z [reporter] cycle 38 morning report updated, state saved, sleeping 300s
+2026-12-23T13:31:32.771Z [scout] cycle 39 scanning repo for docs drift
+2026-12-23T13:31:32.830Z [scout] cycle 39 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:31:34.949Z [omega] cycle 39 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 39: 3 docs drift issues
+2026-12-23T13:31:34.953Z [reporter] cycle 39 morning report updated, state saved, sleeping 300s
+2026-12-23T13:36:34.963Z [scout] cycle 40 scanning repo for docs drift
+2026-12-23T13:36:35.019Z [scout] cycle 40 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:36:37.352Z [omega] cycle 40 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 40: 3 docs drift issues
+2026-12-23T13:36:37.357Z [reporter] cycle 40 morning report updated, state saved, sleeping 300s
+2026-12-23T13:41:37.361Z [scout] cycle 41 scanning repo for docs drift
+2026-12-23T13:41:37.410Z [scout] cycle 41 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:41:40.925Z [omega] cycle 41 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 41: 3 docs drift issues
+2026-12-23T13:41:40.926Z [reporter] cycle 41 morning report updated, state saved, sleeping 300s
+2026-12-23T13:46:40.939Z [scout] cycle 42 scanning repo for docs drift
+2026-12-23T13:46:41.059Z [scout] cycle 42 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:46:47.499Z [omega] cycle 42 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 42: 3 docs drift issues
+2026-12-23T13:46:47.508Z [reporter] cycle 42 morning report updated, state saved, sleeping 300s
+2026-12-23T13:51:47.548Z [scout] cycle 43 scanning repo for docs drift
+2026-12-23T13:51:47.711Z [scout] cycle 43 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:51:51.621Z [omega] cycle 43 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 43: 3 docs drift issues
+2026-12-23T13:51:51.625Z [reporter] cycle 43 morning report updated, state saved, sleeping 300s
+2026-12-23T13:56:51.632Z [scout] cycle 44 scanning repo for docs drift
+2026-12-23T13:56:51.721Z [scout] cycle 44 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T13:56:55.847Z [omega] cycle 44 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 44: 3 docs drift issues
+2026-12-23T13:56:55.900Z [reporter] cycle 44 morning report updated, state saved, sleeping 300s
+2026-12-23T14:01:55.902Z [scout] cycle 45 scanning repo for docs drift
+2026-12-23T14:01:55.936Z [scout] cycle 45 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:01:58.244Z [omega] cycle 45 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 45: 3 docs drift issues
+2026-12-23T14:01:58.248Z [reporter] cycle 45 morning report updated, state saved, sleeping 300s
+2026-12-23T14:06:58.249Z [scout] cycle 46 scanning repo for docs drift
+2026-12-23T14:06:58.298Z [scout] cycle 46 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:07:00.375Z [omega] cycle 46 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 46: 3 docs drift issues
+2026-12-23T14:07:00.386Z [reporter] cycle 46 morning report updated, state saved, sleeping 300s
+2026-12-23T14:12:00.415Z [scout] cycle 47 scanning repo for docs drift
+2026-12-23T14:12:00.549Z [scout] cycle 47 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:12:05.418Z [omega] cycle 47 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 47: 3 docs drift issues
+2026-12-23T14:12:05.427Z [reporter] cycle 47 morning report updated, state saved, sleeping 300s
+2026-12-23T14:17:05.453Z [scout] cycle 48 scanning repo for docs drift
+2026-12-23T14:17:05.518Z [scout] cycle 48 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:17:07.437Z [omega] cycle 48 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 48: 3 docs drift issues
+2026-12-23T14:17:07.440Z [reporter] cycle 48 morning report updated, state saved, sleeping 300s
+2026-12-23T14:22:07.441Z [scout] cycle 49 scanning repo for docs drift
+2026-12-23T14:22:07.503Z [scout] cycle 49 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:22:09.672Z [omega] cycle 49 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 49: 3 docs drift issues
+2026-12-23T14:22:09.673Z [reporter] cycle 49 morning report updated, state saved, sleeping 300s
+2026-12-23T14:27:09.705Z [scout] cycle 50 scanning repo for docs drift
+2026-12-23T14:27:09.905Z [scout] cycle 50 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:27:19.300Z [omega] cycle 50 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 50: 3 docs drift issues
+2026-12-23T14:27:19.307Z [reporter] cycle 50 morning report updated, state saved, sleeping 300s
+2026-12-23T14:32:19.315Z [scout] cycle 51 scanning repo for docs drift
+2026-12-23T14:32:19.331Z [scout] cycle 51 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:32:21.062Z [omega] cycle 51 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 51: 3 docs drift issues
+2026-12-23T14:32:21.068Z [reporter] cycle 51 morning report updated, state saved, sleeping 300s
+2026-12-23T14:37:21.086Z [scout] cycle 52 scanning repo for docs drift
+2026-12-23T14:37:21.176Z [scout] cycle 52 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:37:23.324Z [omega] cycle 52 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 52: 3 docs drift issues
+2026-12-23T14:37:23.328Z [reporter] cycle 52 morning report updated, state saved, sleeping 300s
+2026-12-23T14:42:23.399Z [scout] cycle 53 scanning repo for docs drift
+2026-12-23T14:42:23.502Z [scout] cycle 53 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:42:28.422Z [omega] cycle 53 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 53: 3 docs drift issues
+2026-12-23T14:42:28.437Z [reporter] cycle 53 morning report updated, state saved, sleeping 300s
+2026-12-23T14:47:28.450Z [scout] cycle 54 scanning repo for docs drift
+2026-12-23T14:47:28.500Z [scout] cycle 54 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:47:31.819Z [omega] cycle 54 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 54: 3 docs drift issues
+2026-12-23T14:47:31.822Z [reporter] cycle 54 morning report updated, state saved, sleeping 300s
+2026-12-23T14:52:31.830Z [scout] cycle 55 scanning repo for docs drift
+2026-12-23T14:52:31.874Z [scout] cycle 55 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:52:33.743Z [omega] cycle 55 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 55: 3 docs drift issues
+2026-12-23T14:52:33.747Z [reporter] cycle 55 morning report updated, state saved, sleeping 300s
+2026-12-23T14:57:33.749Z [scout] cycle 56 scanning repo for docs drift
+2026-12-23T14:57:33.852Z [scout] cycle 56 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T14:57:40.098Z [omega] cycle 56 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 56: 3 docs drift issues
+2026-12-23T14:57:40.132Z [reporter] cycle 56 morning report updated, state saved, sleeping 300s
+2026-12-23T15:02:40.140Z [scout] cycle 57 scanning repo for docs drift
+2026-12-23T15:02:40.244Z [scout] cycle 57 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:02:44.597Z [omega] cycle 57 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 57: 3 docs drift issues
+2026-12-23T15:02:44.603Z [reporter] cycle 57 morning report updated, state saved, sleeping 300s
+2026-12-23T15:07:44.611Z [scout] cycle 58 scanning repo for docs drift
+2026-12-23T15:07:44.650Z [scout] cycle 58 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:07:46.534Z [omega] cycle 58 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 58: 3 docs drift issues
+2026-12-23T15:07:46.538Z [reporter] cycle 58 morning report updated, state saved, sleeping 300s
+2026-12-23T15:12:46.547Z [scout] cycle 59 scanning repo for docs drift
+2026-12-23T15:12:46.591Z [scout] cycle 59 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:12:51.665Z [omega] cycle 59 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 59: 3 docs drift issues
+2026-12-23T15:12:51.683Z [reporter] cycle 59 morning report updated, state saved, sleeping 300s
+2026-12-23T15:17:51.691Z [scout] cycle 60 scanning repo for docs drift
+2026-12-23T15:17:51.757Z [scout] cycle 60 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:17:58.250Z [omega] cycle 60 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 60: 3 docs drift issues
+2026-12-23T15:17:58.258Z [reporter] cycle 60 morning report updated, state saved, sleeping 300s
+2026-12-23T15:22:58.266Z [scout] cycle 61 scanning repo for docs drift
+2026-12-23T15:22:58.373Z [scout] cycle 61 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:23:06.586Z [omega] cycle 61 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 61: 3 docs drift issues
+2026-12-23T15:23:06.592Z [reporter] cycle 61 morning report updated, state saved, sleeping 300s
+2026-12-23T15:28:06.596Z [scout] cycle 62 scanning repo for docs drift
+2026-12-23T15:28:06.627Z [scout] cycle 62 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:28:08.491Z [omega] cycle 62 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 62: 3 docs drift issues
+2026-12-23T15:28:08.494Z [reporter] cycle 62 morning report updated, state saved, sleeping 300s
+2026-12-23T15:29:52.714Z [crew] RESUMED from saved state cycle=62 startedAt=2026-12-23T10:20:33.413Z (pull-the-plug recovery, no repeated finished work)
+2026-12-23T15:29:52.735Z [scout] cycle 63 scanning repo for docs drift
+2026-12-23T15:29:52.774Z [scout] cycle 63 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:29:52.780Z [omega] cycle 63 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 63: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:29:52.781Z [reporter] cycle 63 morning report updated, state saved, sleeping 300s
+2026-12-23T15:34:52.786Z [scout] cycle 64 scanning repo for docs drift
+2026-12-23T15:34:52.838Z [scout] cycle 64 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:34:52.842Z [omega] cycle 64 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 64: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:34:52.845Z [reporter] cycle 64 morning report updated, state saved, sleeping 300s
+2026-12-23T15:39:52.846Z [scout] cycle 65 scanning repo for docs drift
+2026-12-23T15:39:52.905Z [scout] cycle 65 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:39:52.910Z [omega] cycle 65 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 65: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:39:52.913Z [reporter] cycle 65 morning report updated, state saved, sleeping 300s
+2026-12-23T15:44:52.928Z [scout] cycle 66 scanning repo for docs drift
+2026-12-23T15:44:53.009Z [scout] cycle 66 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:44:53.021Z [omega] cycle 66 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 66: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:44:53.028Z [reporter] cycle 66 morning report updated, state saved, sleeping 300s
+2026-12-23T15:49:53.045Z [scout] cycle 67 scanning repo for docs drift
+2026-12-23T15:49:53.155Z [scout] cycle 67 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:49:53.165Z [omega] cycle 67 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 67: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:49:53.173Z [reporter] cycle 67 morning report updated, state saved, sleeping 300s
+2026-12-23T15:54:53.225Z [scout] cycle 68 scanning repo for docs drift
+2026-12-23T15:54:53.302Z [scout] cycle 68 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:54:53.318Z [omega] cycle 68 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 68: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:54:53.327Z [reporter] cycle 68 morning report updated, state saved, sleeping 300s
+2026-12-23T15:59:53.352Z [scout] cycle 69 scanning repo for docs drift
+2026-12-23T15:59:53.440Z [scout] cycle 69 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T15:59:53.463Z [omega] cycle 69 agent handoff via OmegaRuntime echo spec: omega run failed: Command failed: omega run --spec omega.agent.json --input "scout handoff cycle 69: 3 docs drift issues"
+/bin/sh: 1: omega: not found
+
+2026-12-23T15:59:53.476Z [reporter] cycle 69 morning report updated, state saved, sleeping 300s
+2026-12-23T16:04:06.021Z [crew] RESUMED from saved state cycle=69 startedAt=2026-12-23T10:20:33.413Z (pull-the-plug recovery, no repeated finished work)
+2026-12-23T16:04:06.047Z [scout] cycle 70 scanning repo for docs drift
+2026-12-23T16:04:06.103Z [scout] cycle 70 scanned 29 files, 3 issue(s): README.md: TODO/FIXME marker; crew.mjs: TODO/FIXME marker; quickstart.ts: scaffold placeholder text
+2026-12-23T16:04:09.476Z [omega] cycle 70 agent handoff via OmegaRuntime echo spec: Echo: scout handoff cycle 70: 3 docs drift issues
+2026-12-23T16:04:09.477Z [reporter] cycle 70 morning report updated, state saved, sleeping 300s

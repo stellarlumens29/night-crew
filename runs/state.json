@@ -1,0 +1,706 @@
+{
+  "startedAt": "2026-12-23T10:20:33.413Z",
+  "cycle": 70,
+  "findings": [
+    {
+      "cycle": 1,
+      "at": "2026-12-23T10:20:42.217Z",
+      "files": 27,
+      "issues": [
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 2,
+      "at": "2026-12-23T10:25:51.119Z",
+      "files": 28,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 3,
+      "at": "2026-12-23T10:30:58.232Z",
+      "files": 28,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 4,
+      "at": "2026-12-23T10:36:16.818Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 5,
+      "at": "2026-12-23T10:41:28.545Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 6,
+      "at": "2026-12-23T10:46:41.453Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 7,
+      "at": "2026-12-23T10:51:55.555Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 8,
+      "at": "2026-12-23T10:57:07.418Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 9,
+      "at": "2026-12-23T11:02:18.751Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 10,
+      "at": "2026-12-23T11:07:29.642Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 11,
+      "at": "2026-12-23T11:12:41.828Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 12,
+      "at": "2026-12-23T11:17:52.157Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 13,
+      "at": "2026-12-23T11:23:05.214Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 14,
+      "at": "2026-12-23T11:28:19.529Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 15,
+      "at": "2026-12-23T11:33:33.118Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 16,
+      "at": "2026-12-23T11:38:42.936Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 17,
+      "at": "2026-12-23T11:43:50.728Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 18,
+      "at": "2026-12-23T11:49:01.117Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 19,
+      "at": "2026-12-23T11:54:09.312Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 20,
+      "at": "2026-12-23T11:59:17.215Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 21,
+      "at": "2026-12-23T12:04:25.550Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 22,
+      "at": "2026-12-23T12:09:37.239Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 23,
+      "at": "2026-12-23T12:10:54.846Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 24,
+      "at": "2026-12-23T12:15:56.842Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 25,
+      "at": "2026-12-23T12:20:59.175Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 26,
+      "at": "2026-12-23T12:26:01.153Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 27,
+      "at": "2026-12-23T12:31:03.224Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 28,
+      "at": "2026-12-23T12:36:05.334Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 29,
+      "at": "2026-12-23T12:41:07.262Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 30,
+      "at": "2026-12-23T12:46:09.641Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 31,
+      "at": "2026-12-23T12:51:11.662Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 32,
+      "at": "2026-12-23T12:56:13.797Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 33,
+      "at": "2026-12-23T13:01:15.972Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 34,
+      "at": "2026-12-23T13:06:17.941Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 35,
+      "at": "2026-12-23T13:11:26.435Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 36,
+      "at": "2026-12-23T13:16:28.503Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 37,
+      "at": "2026-12-23T13:21:30.528Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 38,
+      "at": "2026-12-23T13:26:32.763Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 39,
+      "at": "2026-12-23T13:31:34.950Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 40,
+      "at": "2026-12-23T13:36:37.352Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 41,
+      "at": "2026-12-23T13:41:40.926Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 42,
+      "at": "2026-12-23T13:46:47.499Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 43,
+      "at": "2026-12-23T13:51:51.621Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 44,
+      "at": "2026-12-23T13:56:55.897Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 45,
+      "at": "2026-12-23T14:01:58.244Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 46,
+      "at": "2026-12-23T14:07:00.382Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 47,
+      "at": "2026-12-23T14:12:05.418Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 48,
+      "at": "2026-12-23T14:17:07.437Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 49,
+      "at": "2026-12-23T14:22:09.672Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 50,
+      "at": "2026-12-23T14:27:19.300Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 51,
+      "at": "2026-12-23T14:32:21.062Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 52,
+      "at": "2026-12-23T14:37:23.325Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 53,
+      "at": "2026-12-23T14:42:28.422Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 54,
+      "at": "2026-12-23T14:47:31.819Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 55,
+      "at": "2026-12-23T14:52:33.743Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 56,
+      "at": "2026-12-23T14:57:40.104Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 57,
+      "at": "2026-12-23T15:02:44.597Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 58,
+      "at": "2026-12-23T15:07:46.534Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 59,
+      "at": "2026-12-23T15:12:51.665Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 60,
+      "at": "2026-12-23T15:17:58.250Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 61,
+      "at": "2026-12-23T15:23:06.586Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 62,
+      "at": "2026-12-23T15:28:08.492Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 63,
+      "at": "2026-12-23T15:29:52.780Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 64,
+      "at": "2026-12-23T15:34:52.842Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 65,
+      "at": "2026-12-23T15:39:52.910Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 66,
+      "at": "2026-12-23T15:44:53.022Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 67,
+      "at": "2026-12-23T15:49:53.166Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 68,
+      "at": "2026-12-23T15:54:53.322Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 69,
+      "at": "2026-12-23T15:59:53.465Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    },
+    {
+      "cycle": 70,
+      "at": "2026-12-23T16:04:09.476Z",
+      "files": 29,
+      "issues": [
+        "README.md: TODO/FIXME marker",
+        "crew.mjs: TODO/FIXME marker",
+        "quickstart.ts: scaffold placeholder text"
+      ]
+    }
+  ],
+  "lastCycleAt": "2026-12-23T16:04:09.476Z"
+}
