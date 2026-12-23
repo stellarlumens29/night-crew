@@ -15,6 +15,7 @@
     "@future-agi/omega-core": "1.9.0"
   },
   "devDependencies": {
+    "@future-agi/omega": "^1.9.0",
     "@types/node": "^22.15.21",
     "tsx": "^4.19.4",
     "typescript": "^5.8.3"

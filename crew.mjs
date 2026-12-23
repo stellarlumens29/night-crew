@@ -17,7 +17,7 @@ function scan(){
  return {files:files.length,issues:[...new Set(issues)]};
 }
 async function omegaRun(input){
- try{return execSync(`omega run --spec omega.agent.json --input ${JSON.stringify(input)}`,{cwd:root,timeout:60000,encoding:'utf8'}).trim().split('\n').slice(-2).join(' | ');}
+ try{return execSync(`./node_modules/.bin/omega run --spec omega.agent.json --input ${JSON.stringify(input)}`,{cwd:root,timeout:60000,encoding:'utf8'}).trim().split('\n').slice(-2).join(' | ');}
  catch(e){return 'omega run failed: '+(e.stdout||e.message).toString().slice(0,200);}
 }
 log('crew',resumed?`RESUMED from saved state cycle=${state.cycle} startedAt=${state.startedAt} (pull-the-plug recovery, no repeated finished work)`:`START night shift startedAt=${state.startedAt}`);
